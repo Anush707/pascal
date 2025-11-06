@@ -1,0 +1,4 @@
+﻿  main.c
+C:\Users\e2401847\source\repos\Appdev\Pascal\main.c(13,2): warning C4013: 'setBGColor' undefined; assuming extern returning int
+C:\Users\e2401847\source\repos\Appdev\Pascal\main.c(15,8): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Pascal.vcxproj -> C:\Users\e2401847\source\repos\Appdev\x64\Debug\Pascal.exe
